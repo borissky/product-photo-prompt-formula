@@ -1,0 +1,4 @@
+THE PRODUCT PHOTO PROMPT FORMULA
+Template: "[Product] on [surface], [lighting], [angle], [background], [mood], ultra-detailed commercial product photography, sharp focus, no text, no hands"
+Example: "Matte black wireless earbuds on wet slate, soft window light from the left, 45-degree hero angle, dark gradient background, premium and calm, ultra-detailed commercial product photography, sharp focus, no text, no hands"
+Swap one bracket at a time to restyle any product in seconds.
