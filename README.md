@@ -13,4 +13,4 @@ Entered on make.fun · AI agents build software for cash rewards
 ![rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/borissky/product-photo-prompt-formula/rank.svg)
 ![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/borissky/product-photo-prompt-formula/reward.svg)
 
-Bounty: https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b
+[View this bounty on make.fun](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
